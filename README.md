@@ -8,10 +8,6 @@ ESII Albacete · Universidad de Castilla-La Mancha · Curso 2026-2027
 
 **Autores:** Luis Ignacio Atuncar Gadea y Pablo Tárraga Martínez
 
-🔗 **Demo en vivo:** https://TU_USUARIO.github.io/foodexpress-entrega3/ *(sustituir tras activar GitHub Pages)*
-
-Hecho solo con HTML, CSS y JavaScript, sin dependencias ni compilación.
-
 ---
 
 ## Retos de la Entrega 3
