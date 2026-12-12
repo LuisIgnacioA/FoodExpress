@@ -8,6 +8,8 @@ ESII Albacete · Universidad de Castilla-La Mancha · Curso 2026-2027
 
 **Autores:** Luis Ignacio Atuncar Gadea y Pablo Tárraga Martínez
 
+Hecho solo con HTML, CSS y JavaScript, sin dependencias ni compilación
+
 ---
 
 ## Retos de la Entrega 3
