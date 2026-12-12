@@ -31,7 +31,6 @@ añadido tres cambios pequeños y localizados en `js/app.js` y `css/styles.css`.
 | Reto 3: preferencia del sistema | Chrome → DevTools → Rendering → `prefers-contrast: more` |
 | Tamaño de texto y contraste manual | Perfil → Accesibilidad |
 
-En la demo en vivo, añade lo mismo al final de la URL, por ejemplo `…/foodexpress-entrega3/?zonas`.
 
 ## Cómo abrirlo en local
 
